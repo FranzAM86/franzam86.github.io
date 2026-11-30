@@ -16,12 +16,10 @@ cv/                 Placeholder PDF for the curriculum vitae
 The visible brackets are intentional. Replace the following before considering the site complete:
 
 1. `index.html`, Research & Projects: `[Short description of the project, data sources and method used.]` on desktop and `[Short description]` on mobile.
-2. `index.html`, Research & Projects: `[Article title], [Journal], [Year].`
-3. `index.html`, Research & Projects: the desktop `Read article` link currently points to `#research`; replace it with the publication URL.
-4. `index.html`, CV & Contact: `[professional email]` and its `mailto:%5Bprofessional-email%5D` link; replace both with the professional email address.
-5. `cv/francisco-miguel-alatriste-montiel-cv.pdf`: this is a placeholder PDF. Replace it with the real CV, either keeping the same filename or updating the PDF link in `index.html`.
+2. `index.html`, CV & Contact: `[professional email]` and its `mailto:%5Bprofessional-email%5D` link; replace both with the professional email address.
+3. `cv/francisco-miguel-alatriste-montiel-cv.pdf`: this is a placeholder PDF. Replace it with the real CV, either keeping the same filename or updating the PDF link in `index.html`.
 
-No publication, project description, email address or CV content has been invented.
+No project description, email address or CV content has been invented.
 
 ## Editing content
 
