@@ -289,7 +289,7 @@ h1 {
   color: var(--text-2);
 }
 
-.publication-list {
+.citation-list {
   max-width: 68ch;
   margin: 0;
   padding: 0;
@@ -297,7 +297,7 @@ h1 {
   list-style: none;
 }
 
-.publication-list li + li {
+.citation-list li + li {
   margin-top: 10px;
 }
 
@@ -497,7 +497,7 @@ h1 {
   }
 
   .research-row p:not(.tag),
-  .publication-list {
+  .citation-list {
     margin-top: 2px;
     font-size: 15px;
   }
