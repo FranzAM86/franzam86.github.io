@@ -289,6 +289,18 @@ h1 {
   color: var(--text-2);
 }
 
+.publication-list {
+  max-width: 68ch;
+  margin: 0;
+  padding: 0;
+  color: var(--text-2);
+  list-style: none;
+}
+
+.publication-list li + li {
+  margin-top: 10px;
+}
+
 .tag {
   margin: 0;
   color: var(--text-2);
@@ -484,7 +496,8 @@ h1 {
     margin-bottom: 0;
   }
 
-  .research-row p:not(.tag) {
+  .research-row p:not(.tag),
+  .publication-list {
     margin-top: 2px;
     font-size: 15px;
   }
