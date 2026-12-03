@@ -8,17 +8,14 @@ A minimal static one-page website built with plain HTML and CSS for GitHub Pages
 index.html          Page content, metadata and mobile menu script
 css/styles.css      Design tokens, layout, responsive styles and accessibility states
 assets/             SVG monogram, favicon, hero illustration and icon sprite
-cv/                 Placeholder PDF for the curriculum vitae
+cv/                 Curriculum vitae PDF
 ```
 
 ## Placeholders to replace
 
 The visible brackets are intentional. Replace the following before considering the site complete:
 
-1. `index.html`, Research & Projects: `[Short description of the project, data sources and method used.]` on desktop and `[Short description]` on mobile.
-2. `cv/francisco-miguel-alatriste-montiel-cv.pdf`: this is a placeholder PDF. Replace it with the real CV, either keeping the same filename or updating the PDF link in `index.html`.
-
-No project description or CV content has been invented.
+1. `index.html`, Research & Projects: the bracketed cybercrime project description on desktop and mobile.
 
 ## Editing content
 
